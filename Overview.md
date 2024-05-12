@@ -7,7 +7,7 @@ EVM has several different registers with different uses.
 * RSP: the return stack pointer
 * r0-r4: general purpose registers
 * r5: index register (warning, if you do not reset this, it may affect some instructions)
-* lo, hi: memory pointers. The address pointed to is in the form HI-LO
+* lo, hi: memory pointers. The address pointed to is in the form HILO
 * flags: contains the equals flag, the greater than flag, and the running flag
 
 ## Memory
@@ -30,7 +30,7 @@ Some instructions which involve indexing memory will use r5 as an offset, theref
 
 ## Subroutines
 
-Any time a subroutine is called, the next address is pushed to the stack and the pc is set right away to the value of HI-LO, as a normal jump function. When `ret` is used, this pushed value is simply loaded to the hi and lo registers, therefore you must manually `jmp` to the return address.
+Any time a subroutine is called, the next address is pushed to the stack and the pc is set right away to the value of HILO, as a normal jump function. When `ret` is used, this pushed value is simply loaded to the hi and lo registers, therefore you must manually `jmp` to the return address.
 
 ## Input and output
 
