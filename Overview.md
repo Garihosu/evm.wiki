@@ -1,5 +1,3 @@
-# EVM System
-
 ## Registers
 
 EVM has several different registers with different uses.
